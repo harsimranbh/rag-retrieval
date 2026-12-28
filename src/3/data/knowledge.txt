@@ -1,0 +1,5 @@
+Python is a programming language.
+Pydantic validates Python data.
+FastAPI is a Python web framework.
+Function calling allows AI models to request tools.
+The product price is 250 dollars.
