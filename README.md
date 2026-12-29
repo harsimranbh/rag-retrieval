@@ -2,12 +2,110 @@
 
 A hands-on learning project for building an end-to-end agent that retrieves information about RAG research and emerging trends.
 
-## Learning roadmap
+# Gemini AI Agent Playground
 
-### 1. LLM APIs, structured outputs, and tool use
+A hands-on Python project for learning how to build
+AI-powered applications using Google's Gemini API.
 
-**Goal:** Become fluent with production-style LLM API calls, including schemas, tools, errors, and cost.
+## Project Overview
 
-- [x] **Session 1:** Create the repository and a `uv` environment, set up API keys safely, and study the API docs for messages, streaming, and tool use.
-- [x] **Session 2:** Build a structured-extraction script that turns messy text into validated JSON using Pydantic, with a retry on validation failure.
-- [x] **Session 3:** Add function calling with two tools (for example, a calculator and a web or file search) and handle multi-turn tool results.
+This repository demonstrates:
+
+- Gemini API integration
+- Structured data extraction using Pydantic
+- Function calling
+- Multi-turn conversations
+- API timeout handling
+- Exponential backoff
+- Rate-limit handling
+- Token usage and cost tracking
+
+## Technology Stack
+
+- Python
+- Google Gemini API
+- Google Gen AI SDK
+- Pydantic
+- uv
+- Git
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <your-repository-url>
+cd rag-retrieval
+```
+
+Install dependencies:
+
+```bash
+uv sync
+```
+
+## Environment Configuration
+
+Create a `.env` file:
+
+```env
+GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=gemini-2.5-flash
+```
+
+Never commit API keys to Git.
+
+## Learning Sessions
+
+### Session 1: Project Setup
+
+- Git repository
+- uv environment
+- Gemini API configuration
+- Messages and streaming
+
+### Session 2: Structured Extraction
+
+- Pydantic models
+- JSON validation
+- Automatic retries
+
+### Session 3: Function Calling
+
+- Calculator tool
+- File-search tool
+- Multi-turn conversations
+
+### Session 4: API Reliability
+
+- Timeouts
+- Exponential backoff
+- Rate-limit handling
+- Token usage logging
+- Cost estimation
+
+## Running Examples
+
+Run an example:
+
+```bash
+uv run python 01_basic_call.py
+```
+
+Adjust the filename to run other examples.
+
+## Capstone Project
+
+A hands-on learning project for building an end-to-end agent that retrieves information about RAG research and emerging trends.
+
+## Future Improvements
+
+- Document search
+- Retrieval-augmented generation (RAG)
+- Automated testing
+- Evaluation pipelines
+- Deployment
+
+## License
+
+For educational use.
